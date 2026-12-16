@@ -1,0 +1,94 @@
+<svg viewBox="0 0 680 340" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>工业时代闭合循环与 AI 时代供需断环对比</title>
+<desc>左侧为工业时代的闭合循环：生产扩张同步分发工资并形成有效需求；右侧为 AI 时代的供需断环：AI 扩张供给但不领取工资也不消费，导致有效需求收缩并撞上双重天花板。</desc>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#185FA5"/>
+  </marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A32D2D"/>
+  </marker>
+  <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#bbb"/>
+  </marker>
+</defs>
+<style>
+  .title{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:13px;fill:#1a1a1a;font-weight:600}
+  .node{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:12px;fill:#1a1a1a;font-weight:500}
+  .node-muted{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:12px;fill:#888;font-weight:400}
+  .node-red{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:12px;fill:#A32D2D;font-weight:500}
+  .sub{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:11px;fill:#666;font-weight:400}
+  .note-blue{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:11px;fill:#185FA5;font-weight:500}
+  .note-red{font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB",sans-serif;font-size:11px;fill:#A32D2D;font-weight:500}
+</style>
+
+<!-- Left panel: Industrial closed loop -->
+<text class="title" x="167" y="28" text-anchor="middle">工业时代：闭合循环</text>
+
+<!-- Left panel nodes -->
+<rect x="107" y="54" width="120" height="34" rx="5" fill="#f4f8fc" stroke="#185FA5" stroke-width="1.2"/>
+<text class="node" x="167" y="75" text-anchor="middle">生产扩张</text>
+
+<rect x="216" y="143" width="104" height="34" rx="5" fill="#f4f8fc" stroke="#185FA5" stroke-width="1.2"/>
+<text class="node" x="268" y="164" text-anchor="middle">雇佣与工资</text>
+
+<rect x="102" y="232" width="130" height="34" rx="5" fill="#f4f8fc" stroke="#185FA5" stroke-width="1.2"/>
+<text class="node" x="167" y="253" text-anchor="middle">有效需求</text>
+
+<rect x="14" y="143" width="104" height="34" rx="5" fill="#f4f8fc" stroke="#185FA5" stroke-width="1.2"/>
+<text class="node" x="66" y="164" text-anchor="middle">消费吸收</text>
+
+<!-- Left panel clockwise arrows -->
+<path d="M 229 71 Q 268 75, 268 139" fill="none" stroke="#185FA5" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<path d="M 268 179 Q 268 245, 236 249" fill="none" stroke="#185FA5" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<path d="M 100 249 Q 66 245, 66 181" fill="none" stroke="#185FA5" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<path d="M 66 141 Q 66 75, 103 71" fill="none" stroke="#185FA5" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+
+<!-- Left panel center note -->
+<text class="note-blue" x="167" y="156" text-anchor="middle">生产同步分发</text>
+<text class="sub" x="167" y="172" text-anchor="middle">社会购买力</text>
+
+<!-- Center divider -->
+<line x1="340" y1="24" x2="340" y2="286" stroke="rgba(0,0,0,0.12)" stroke-width="0.7" stroke-dasharray="3 4"/>
+
+<!-- Right panel: AI supply shock -->
+<text class="title" x="513" y="28" text-anchor="middle">AI 时代：循环断环</text>
+
+<!-- Right panel nodes -->
+<rect x="453" y="54" width="120" height="34" rx="5" fill="#fdf5f5" stroke="#A32D2D" stroke-width="1.4"/>
+<text class="node-red" x="513" y="75" text-anchor="middle">AI 扩张供给 ↑</text>
+
+<rect x="562" y="143" width="104" height="34" rx="5" fill="#fafafa" stroke="#ccc" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text class="node-muted" x="614" y="164" text-anchor="middle">人类工资</text>
+
+<rect x="448" y="232" width="130" height="34" rx="5" fill="#fdf5f5" stroke="#A32D2D" stroke-width="1.2"/>
+<text class="node-red" x="513" y="253" text-anchor="middle">有效需求 ↓</text>
+
+<rect x="360" y="143" width="104" height="34" rx="5" fill="#fdf5f5" stroke="#A32D2D" stroke-width="1.2"/>
+<text class="node-red" x="412" y="164" text-anchor="middle">双重天花板</text>
+
+<!-- Right panel broken top-right link -->
+<path d="M 575 71 Q 614 75, 614 139" fill="none" stroke="#A32D2D" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.5"/>
+<!-- Crisp X break marker at (604, 93) -->
+<line x1="598" y1="87" x2="610" y2="99" stroke="#A32D2D" stroke-width="2" stroke-linecap="round"/>
+<line x1="610" y1="87" x2="598" y2="99" stroke="#A32D2D" stroke-width="2" stroke-linecap="round"/>
+
+<!-- Right panel weakened bottom-right link -->
+<path d="M 614 179 Q 614 245, 582 249" fill="none" stroke="#bbb" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#arrow-muted)"/>
+
+<!-- Right panel shrinking demand into ceiling -->
+<path d="M 446 249 Q 412 245, 412 181" fill="none" stroke="#A32D2D" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+
+<!-- Right panel blocked feedback back to AI supply -->
+<path d="M 412 141 Q 412 85, 439 74" fill="none" stroke="#A32D2D" stroke-width="1.5"/>
+<!-- Barrier bar blocking return into AI Supply -->
+<line x1="442" y1="64" x2="442" y2="82" stroke="#A32D2D" stroke-width="2.2" stroke-linecap="round"/>
+
+<!-- Right panel center note -->
+<text class="note-red" x="513" y="150" text-anchor="middle">不领工资</text>
+<text class="note-red" x="513" y="165" text-anchor="middle">不参与消费</text>
+<text class="sub" x="513" y="181" text-anchor="middle">供给与购买力脱钩</text>
+
+<!-- Bottom caption -->
+<text class="sub" x="340" y="316" text-anchor="middle">工业循环：生产同步分发购买力；AI 冲击：供给扩张，但工资驱动的有效需求脱钩</text>
+</svg>
